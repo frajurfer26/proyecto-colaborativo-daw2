@@ -1,0 +1,49 @@
+body{
+    font-family: "lobster";
+}
+
+
+
+.encabezado{
+    text-align: center;
+
+}
+
+
+
+.contenedor{
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px;
+    width: 85%;
+    height: auto;
+    padding-left: 120px;
+    
+
+}
+
+.contenedor div img{
+    width: 310px;
+    height: auto;
+    border-radius: 20px;
+    
+}
+
+.contenedor div{
+    border: 1px solid black;
+    border-radius: 20px;
+    width: 340px;
+    text-align: center;
+    padding: 10px;
+    
+
+}
+
+.redes{
+    float: right;
+}
+.redes img{
+    width: 55px;
+    height: auto;
+}
