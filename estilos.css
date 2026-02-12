@@ -11,18 +11,6 @@ body{
 
 
 
-.contenedor{
-    background-color: rgb(255, 255, 255);
-    display: flex;
-    flex-wrap: wrap;
-    padding: 10px;
-    width: 85%;
-    height: auto;
-    padding-left: 120px;
-    
-
-}
-
 .contenedor div img{
     width: 310px;
     height: auto;
