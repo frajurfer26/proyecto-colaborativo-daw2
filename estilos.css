@@ -1,0 +1,14 @@
+body{
+    font-family: "lobster";
+}
+
+
+
+
+.redes{
+    float: right;
+}
+.redes img{
+    width: 55px;
+    height: auto;
+}
